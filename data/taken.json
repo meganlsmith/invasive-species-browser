@@ -1,0 +1,4 @@
+{
+  "_comment": "List the slugs of species students have claimed, e.g. \"aedes-albopictus\". They show as Taken on the site. Slugs are in data/species.json.",
+  "taken": []
+}

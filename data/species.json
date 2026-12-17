@@ -1,0 +1,1331 @@
+{
+ "checked": "2026-12-16",
+ "species": [
+  {
+   "slug": "aedes-albopictus",
+   "species": "Aedes albopictus",
+   "common": "Asian tiger mosquito",
+   "group": "Insect",
+   "tier": "Recommended",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "Southeast and South Asia",
+   "marker": "cytb",
+   "gbif": {
+    "total": 176163,
+    "na": 42948,
+    "native": 25724
+   },
+   "notes": "COI has 6,254 records, mostly not checked; cytb is cleaner. Also invaded Europe: a multi-range story.",
+   "markers": [
+    {
+     "marker": "COI",
+     "records": 6254,
+     "checked": 600,
+     "with_country": 538,
+     "na": 6,
+     "native": 233,
+     "top": "South Korea 151; Belgium 107; Colombia 55; Austria 48; India 37; Cameroon 24; Turkey 20; Nepal 16",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Aedes%20albopictus%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "cytb",
+     "records": 517,
+     "checked": 517,
+     "with_country": 516,
+     "na": 151,
+     "native": 216,
+     "top": "South Korea 163; USA 125; Indian Ocean 45; Mexico 26; China 24; Turkey 20; Portugal 17; Marshall Islands 15",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Aedes%20albopictus%22%5BOrganism%5D%20AND%20%28%22cytb%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20b%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "harmonia-axyridis",
+   "species": "Harmonia axyridis",
+   "common": "Asian lady beetle",
+   "group": "Insect",
+   "tier": "Recommended",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "East Asia (China, Japan, Korea, Russian Far East)",
+   "marker": "COI",
+   "gbif": {
+    "total": 1067963,
+    "na": 257288,
+    "native": 23789
+   },
+   "notes": "Classic bridgehead case: eastern NA was the source of later invasions.",
+   "markers": [
+    {
+     "marker": "COI",
+     "records": 846,
+     "checked": 600,
+     "with_country": 564,
+     "na": 403,
+     "native": 117,
+     "top": "Canada 370; China 68; USA 33; Russia 19; Japan 17; Germany 16; South Korea 13; Argentina 10",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Harmonia%20axyridis%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "cytb",
+     "records": 24,
+     "checked": 24,
+     "with_country": 22,
+     "na": 0,
+     "native": 20,
+     "top": "China 20; Brazil 2",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Harmonia%20axyridis%22%5BOrganism%5D%20AND%20%28%22cytb%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20b%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "popillia-japonica",
+   "species": "Popillia japonica",
+   "common": "Japanese beetle",
+   "group": "Insect",
+   "tier": "Recommended",
+   "se": "Partly (Appalachian states)",
+   "se_yes": false,
+   "native_range": "Japan",
+   "marker": "cytb",
+   "gbif": {
+    "total": 169196,
+    "na": 64719,
+    "native": 1809
+   },
+   "notes": "Recent Azores/Italy invasions in the same data.",
+   "markers": [
+    {
+     "marker": "COI",
+     "records": 319,
+     "checked": 319,
+     "with_country": 316,
+     "na": 138,
+     "native": 96,
+     "top": "Japan 96; USA 92; Canada 46; Portugal 40; Italy 24; Switzerland 15; Slovenia 2; Iraq 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Popillia%20japonica%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "cytb",
+     "records": 271,
+     "checked": 271,
+     "with_country": 271,
+     "na": 97,
+     "native": 96,
+     "top": "Japan 96; USA 78; Portugal 40; Italy 23; Canada 19; Switzerland 15",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Popillia%20japonica%22%5BOrganism%5D%20AND%20%28%22cytb%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20b%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "osteopilus-septentrionalis",
+   "species": "Osteopilus septentrionalis",
+   "common": "Cuban treefrog",
+   "group": "Amphibian",
+   "tier": "Recommended",
+   "se": "Yes (FL)",
+   "se_yes": true,
+   "native_range": "Cuba, Bahamas, Cayman Islands",
+   "marker": "cytb",
+   "gbif": {
+    "total": 28773,
+    "na": 24696,
+    "native": 2513
+   },
+   "notes": "Cuba-to-Florida phylogeography is published.",
+   "markers": [
+    {
+     "marker": "cytb",
+     "records": 230,
+     "checked": 230,
+     "with_country": 230,
+     "na": 56,
+     "native": 172,
+     "top": "Cuba 164; USA 56; Cayman Islands 5; Bahamas 3; Anguilla 2",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Osteopilus%20septentrionalis%22%5BOrganism%5D%20AND%20%28%22cytb%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20b%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "16S",
+     "records": 7,
+     "checked": 7,
+     "with_country": 6,
+     "na": 1,
+     "native": 5,
+     "top": "Cuba 5; USA 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Osteopilus%20septentrionalis%22%5BOrganism%5D%20AND%20%2216S%20ribosomal%20RNA%22%5BAll%20Fields%5D%20AND%20mitochondrion%5Bfilter%5D"
+    }
+   ]
+  },
+  {
+   "slug": "hydrilla-verticillata",
+   "species": "Hydrilla verticillata",
+   "common": "Hydrilla",
+   "group": "Plant",
+   "tier": "Recommended",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "Asia and Australia",
+   "marker": "ITS",
+   "gbif": {
+    "total": 19452,
+    "na": 14813,
+    "native": 2972
+   },
+   "notes": "Two NA biotypes (dioecious, monoecious) with different origins. ITS is multi-copy.",
+   "markers": [
+    {
+     "marker": "rbcL",
+     "records": 158,
+     "checked": 158,
+     "with_country": 36,
+     "na": 8,
+     "native": 27,
+     "top": "China 26; USA 8; United Kingdom 1; Japan 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Hydrilla%20verticillata%22%5BOrganism%5D%20AND%20%22rbcL%22%5BAll%20Fields%5D"
+    },
+    {
+     "marker": "ITS",
+     "records": 131,
+     "checked": 131,
+     "with_country": 125,
+     "na": 56,
+     "native": 62,
+     "top": "USA 56; Australia 15; China 14; South Korea 9; India 5; Taiwan 4; Indonesia 4; Viet Nam 3",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Hydrilla%20verticillata%22%5BOrganism%5D%20AND%20%28%22internal%20transcribed%20spacer%22%5BAll%20Fields%5D%20OR%20%22ITS1%22%5BAll%20Fields%5D%20OR%20%22ITS2%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "carcinus-maenas",
+   "species": "Carcinus maenas",
+   "common": "European green crab",
+   "group": "Crustacean",
+   "tier": "Recommended",
+   "se": "No (NE and Pacific coasts)",
+   "se_yes": false,
+   "native_range": "European and North African Atlantic coasts",
+   "marker": "COI",
+   "gbif": {
+    "total": 273319,
+    "na": 92614,
+    "native": 178623
+   },
+   "notes": "Also invaded Australia and Argentina; good for multiple-introduction questions.",
+   "markers": [
+    {
+     "marker": "COI",
+     "records": 922,
+     "checked": 600,
+     "with_country": 542,
+     "na": 378,
+     "native": 50,
+     "top": "Canada 245; USA 133; Australia 62; Argentina 48; Germany 27; Portugal 5; North Sea 4; Denmark 4",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Carcinus%20maenas%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "cytb",
+     "records": 50,
+     "checked": 50,
+     "with_country": 2,
+     "na": 2,
+     "native": 0,
+     "top": "Canada 2",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Carcinus%20maenas%22%5BOrganism%5D%20AND%20%28%22cytb%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20b%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "pterois-volitans",
+   "species": "Pterois volitans",
+   "common": "Red lionfish",
+   "group": "Fish",
+   "tier": "Recommended",
+   "se": "Yes (Gulf, Atlantic)",
+   "se_yes": true,
+   "native_range": "Indo-West Pacific",
+   "marker": "control region",
+   "gbif": {
+    "total": 45604,
+    "na": 39723,
+    "native": 3852
+   },
+   "notes": "Native-range samples are few next to Atlantic ones; P. miles hybrid issue.",
+   "markers": [
+    {
+     "marker": "control region",
+     "records": 470,
+     "checked": 470,
+     "with_country": 292,
+     "na": 247,
+     "native": 36,
+     "top": "USA 212; Indonesia 26; Panama 22; Bahamas 13; Philippines 10; Jordan 5; Atlantic Ocean 4",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Pterois%20volitans%22%5BOrganism%5D%20AND%20%28%22control%20region%22%5BAll%20Fields%5D%20OR%20%22D-loop%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "COI",
+     "records": 300,
+     "checked": 300,
+     "with_country": 251,
+     "na": 230,
+     "native": 11,
+     "top": "Puerto Rico 180; Brazil 39; USA 5; Mexico 5; Viet Nam 5; Atlantic Ocean 4; Philippines 3; French Guiana 2",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Pterois%20volitans%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "channa-argus",
+   "species": "Channa argus",
+   "common": "Northern snakehead",
+   "group": "Fish",
+   "tier": "Recommended",
+   "se": "Partly (AR)",
+   "se_yes": false,
+   "native_range": "China, Korea, Russian Far East",
+   "marker": "COI",
+   "gbif": {
+    "total": 7833,
+    "na": 5997,
+    "native": 887
+   },
+   "notes": "Several separate US introductions (live-food trade).",
+   "markers": [
+    {
+     "marker": "control region",
+     "records": 305,
+     "checked": 305,
+     "with_country": 46,
+     "na": 2,
+     "native": 44,
+     "top": "China 44; USA 2",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Channa%20argus%22%5BOrganism%5D%20AND%20%28%22control%20region%22%5BAll%20Fields%5D%20OR%20%22D-loop%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "COI",
+     "records": 102,
+     "checked": 102,
+     "with_country": 83,
+     "na": 32,
+     "native": 43,
+     "top": "China 42; USA 32; Uzbekistan 7; Japan 1; South Korea 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Channa%20argus%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "imperata-cylindrica",
+   "species": "Imperata cylindrica",
+   "common": "Cogongrass",
+   "group": "Plant",
+   "tier": "Recommended",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "Asia (also Africa)",
+   "marker": "trnL-F",
+   "gbif": {
+    "total": 51864,
+    "na": 2512,
+    "native": 9220
+   },
+   "notes": "Native samples mostly Japan (one study).",
+   "markers": [
+    {
+     "marker": "trnL-F",
+     "records": 257,
+     "checked": 257,
+     "with_country": 238,
+     "na": 26,
+     "native": 196,
+     "top": "Japan 194; USA 26; Nigeria 7; Benin 5; Cameroon 3; China 2; South Africa 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Imperata%20cylindrica%22%5BOrganism%5D%20AND%20%28%22trnL%22%5BAll%20Fields%5D%20OR%20%22trnL-trnF%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "ITS",
+     "records": 104,
+     "checked": 104,
+     "with_country": 70,
+     "na": 26,
+     "native": 22,
+     "top": "USA 26; Japan 12; Nigeria 7; China 5; Benin 5; South Korea 4; Kuwait 3; Cameroon 3",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Imperata%20cylindrica%22%5BOrganism%5D%20AND%20%28%22internal%20transcribed%20spacer%22%5BAll%20Fields%5D%20OR%20%22ITS1%22%5BAll%20Fields%5D%20OR%20%22ITS2%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "lycorma-delicatula",
+   "species": "Lycorma delicatula",
+   "common": "Spotted lanternfly",
+   "group": "Insect",
+   "tier": "Recommended",
+   "se": "Partly (NC, TN, VA)",
+   "se_yes": false,
+   "native_range": "China",
+   "marker": "cytb",
+   "gbif": {
+    "total": 80534,
+    "na": 76106,
+    "native": 2171
+   },
+   "notes": "Also invasive in Korea and Japan; source tracing to China.",
+   "markers": [
+    {
+     "marker": "COI",
+     "records": 800,
+     "checked": 600,
+     "with_country": 553,
+     "na": 13,
+     "native": 160,
+     "top": "South Korea 380; China 160; USA 13",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Lycorma%20delicatula%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "cytb",
+     "records": 434,
+     "checked": 434,
+     "with_country": 406,
+     "na": 24,
+     "native": 302,
+     "top": "China 302; South Korea 70; USA 24; Japan 10",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Lycorma%20delicatula%22%5BOrganism%5D%20AND%20%28%22cytb%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20b%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "dreissena-polymorpha",
+   "species": "Dreissena polymorpha",
+   "common": "Zebra mussel",
+   "group": "Mollusc",
+   "tier": "Recommended",
+   "se": "Partly (Mississippi R.)",
+   "se_yes": false,
+   "native_range": "Ponto-Caspian region (Black, Caspian seas)",
+   "marker": "COI",
+   "gbif": {
+    "total": 42267,
+    "na": 12550,
+    "native": 1166
+   },
+   "notes": "Sister D. bugensis (quagga) is a backup option.",
+   "markers": [
+    {
+     "marker": "COI",
+     "records": 332,
+     "checked": 332,
+     "with_country": 254,
+     "na": 22,
+     "native": 168,
+     "top": "Russia 158; Italy 26; Canada 17; Belarus 15; Germany 9; Moldova 6; Netherlands 5; USA 5",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Dreissena%20polymorpha%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "cytb",
+     "records": 62,
+     "checked": 62,
+     "with_country": 40,
+     "na": 40,
+     "native": 0,
+     "top": "USA 36; Canada 4",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Dreissena%20polymorpha%22%5BOrganism%5D%20AND%20%28%22cytb%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20b%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "linepithema-humile",
+   "species": "Linepithema humile",
+   "common": "Argentine ant",
+   "group": "Insect",
+   "tier": "Recommended",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "Paran\u00e1 River basin, South America",
+   "marker": "COI",
+   "gbif": {
+    "total": 21051,
+    "na": 15357,
+    "native": 420
+   },
+   "notes": "Supercolony story; NA COI pool is small.",
+   "markers": [
+    {
+     "marker": "COI",
+     "records": 83,
+     "checked": 83,
+     "with_country": 58,
+     "na": 24,
+     "native": 18,
+     "top": "USA 24; Argentina 17; Japan 9; South Korea 2; New Zealand 2; South Africa 1; Spain 1; Italy 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Linepithema%20humile%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "cytb",
+     "records": 40,
+     "checked": 40,
+     "with_country": 35,
+     "na": 1,
+     "native": 17,
+     "top": "Argentina 17; Japan 10; France 4; South Korea 2; Spain 1; USA 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Linepithema%20humile%22%5BOrganism%5D%20AND%20%28%22cytb%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20b%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "corbicula-fluminea",
+   "species": "Corbicula fluminea",
+   "common": "Asian clam",
+   "group": "Mollusc",
+   "tier": "Recommended",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "East and Southeast Asia",
+   "marker": "COI",
+   "gbif": {
+    "total": 69588,
+    "na": 41980,
+    "native": 1765
+   },
+   "notes": "Clonal lineages (Forms A, B, C); taxonomy is messy.",
+   "markers": [
+    {
+     "marker": "COI",
+     "records": 484,
+     "checked": 484,
+     "with_country": 328,
+     "na": 18,
+     "native": 254,
+     "top": "China 123; South Korea 46; Japan 29; Myanmar 29; Russia 26; Viet Nam 10; USA 10; Italy 8",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Corbicula%20fluminea%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "cytb",
+     "records": 35,
+     "checked": 35,
+     "with_country": 5,
+     "na": 0,
+     "native": 3,
+     "top": "Japan 3; Portugal 2",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Corbicula%20fluminea%22%5BOrganism%5D%20AND%20%28%22cytb%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20b%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "sturnus-vulgaris",
+   "species": "Sturnus vulgaris",
+   "common": "European starling",
+   "group": "Bird",
+   "tier": "Recommended",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "Europe and western Asia",
+   "marker": "control region",
+   "gbif": {
+    "total": 28040768,
+    "na": 19274904,
+    "native": 7166472
+   },
+   "notes": "Single 1890 Central Park release; nice bottleneck test.",
+   "markers": [
+    {
+     "marker": "control region",
+     "records": 107,
+     "checked": 107,
+     "with_country": 80,
+     "na": 25,
+     "native": 18,
+     "top": "Australia 31; USA 25; United Kingdom 17; Argentina 6; Germany 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Sturnus%20vulgaris%22%5BOrganism%5D%20AND%20%28%22control%20region%22%5BAll%20Fields%5D%20OR%20%22D-loop%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "COI",
+     "records": 55,
+     "checked": 55,
+     "with_country": 50,
+     "na": 11,
+     "native": 9,
+     "top": "Iran 13; Uzbekistan 7; Canada 6; USA 5; Russia 5; New Zealand 5; Australia 3; Sweden 2",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Sturnus%20vulgaris%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "neogobius-melanostomus",
+   "species": "Neogobius melanostomus",
+   "common": "Round goby",
+   "group": "Fish",
+   "tier": "Recommended",
+   "se": "No (Great Lakes)",
+   "se_yes": false,
+   "native_range": "Ponto-Caspian region",
+   "marker": "COI",
+   "gbif": {
+    "total": 82844,
+    "na": 19703,
+    "native": 1878
+   },
+   "notes": "Ballast-water introduction from Ponto-Caspian.",
+   "markers": [
+    {
+     "marker": "COI",
+     "records": 158,
+     "checked": 158,
+     "with_country": 134,
+     "na": 17,
+     "native": 77,
+     "top": "Turkey 36; Russia 35; Austria 16; Germany 14; Canada 10; USA 7; Georgia 4; Poland 3",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Neogobius%20melanostomus%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "cytb",
+     "records": 154,
+     "checked": 154,
+     "with_country": 27,
+     "na": 7,
+     "native": 14,
+     "top": "Ukraine 9; USA 7; Russia 4; Estonia 3; Croatia 2; Poland 1; Bulgaria 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Neogobius%20melanostomus%22%5BOrganism%5D%20AND%20%28%22cytb%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20b%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "pueraria-montana",
+   "species": "Pueraria montana",
+   "common": "Kudzu",
+   "group": "Plant",
+   "tier": "Recommended",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "East and Southeast Asia",
+   "marker": "matK",
+   "gbif": {
+    "total": 29556,
+    "na": 12832,
+    "native": 15250
+   },
+   "notes": "ITS has more records (325) but mostly native.",
+   "markers": [
+    {
+     "marker": "ITS",
+     "records": 325,
+     "checked": 325,
+     "with_country": 59,
+     "na": 15,
+     "native": 41,
+     "top": "China 31; USA 15; Japan 10; Canada 3",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Pueraria%20montana%22%5BOrganism%5D%20AND%20%28%22internal%20transcribed%20spacer%22%5BAll%20Fields%5D%20OR%20%22ITS1%22%5BAll%20Fields%5D%20OR%20%22ITS2%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "matK",
+     "records": 56,
+     "checked": 56,
+     "with_country": 33,
+     "na": 15,
+     "native": 18,
+     "top": "Japan 16; USA 15; China 2",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Pueraria%20montana%22%5BOrganism%5D%20AND%20%22matK%22%5BAll%20Fields%5D"
+    }
+   ]
+  },
+  {
+   "slug": "pomacea-maculata",
+   "species": "Pomacea maculata",
+   "common": "Giant applesnail",
+   "group": "Mollusc",
+   "tier": "Recommended",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "South America (Argentina, Brazil, Uruguay)",
+   "marker": "COI",
+   "gbif": {
+    "total": 7374,
+    "na": 6475,
+    "native": 464
+   },
+   "notes": "Also invasive across Asia; confused with P. canaliculata.",
+   "markers": [
+    {
+     "marker": "COI",
+     "records": 243,
+     "checked": 243,
+     "with_country": 134,
+     "na": 16,
+     "native": 12,
+     "top": "China 91; USA 16; Taiwan 8; Brazil 7; Uruguay 5; Indonesia 3; Cambodia 2; Singapore 2",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Pomacea%20maculata%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "16S",
+     "records": 5,
+     "checked": 5,
+     "with_country": 2,
+     "na": 0,
+     "native": 0,
+     "top": "Singapore 2",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Pomacea%20maculata%22%5BOrganism%5D%20AND%20%2216S%20ribosomal%20RNA%22%5BAll%20Fields%5D%20AND%20mitochondrion%5Bfilter%5D"
+    }
+   ]
+  },
+  {
+   "slug": "hypophthalmichthys-molitrix",
+   "species": "Hypophthalmichthys molitrix",
+   "common": "Silver carp",
+   "group": "Fish",
+   "tier": "Recommended",
+   "se": "Yes (Mississippi R.)",
+   "se_yes": true,
+   "native_range": "China and Russian Far East",
+   "marker": "COI",
+   "gbif": {
+    "total": 13172,
+    "na": 11309,
+    "native": 214
+   },
+   "notes": "GBIF native-range points are sparse (214).",
+   "markers": [
+    {
+     "marker": "COI",
+     "records": 439,
+     "checked": 439,
+     "with_country": 186,
+     "na": 12,
+     "native": 74,
+     "top": "China 71; India 31; Pakistan 23; USA 12; Iraq 10; Mexico 8; Uzbekistan 8; Bangladesh 6",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Hypophthalmichthys%20molitrix%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "control region",
+     "records": 332,
+     "checked": 332,
+     "with_country": 4,
+     "na": 0,
+     "native": 4,
+     "top": "China 2; Viet Nam 1; Russia 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Hypophthalmichthys%20molitrix%22%5BOrganism%5D%20AND%20%28%22control%20region%22%5BAll%20Fields%5D%20OR%20%22D-loop%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "potamopyrgus-antipodarum",
+   "species": "Potamopyrgus antipodarum",
+   "common": "New Zealand mudsnail",
+   "group": "Mollusc",
+   "tier": "Recommended",
+   "se": "No (West, Great Lakes)",
+   "se_yes": false,
+   "native_range": "New Zealand",
+   "marker": "COI",
+   "gbif": {
+    "total": 186545,
+    "na": 3070,
+    "native": 9967
+   },
+   "notes": "Clonal lineages; NA sample is small.",
+   "markers": [
+    {
+     "marker": "COI",
+     "records": 416,
+     "checked": 416,
+     "with_country": 349,
+     "na": 11,
+     "native": 307,
+     "top": "New Zealand 307; Germany 13; USA 7; Spain 6; United Kingdom 5; Canada 4; France 3; Japan 3",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Potamopyrgus%20antipodarum%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "cytb",
+     "records": 165,
+     "checked": 165,
+     "with_country": 16,
+     "na": 9,
+     "native": 7,
+     "top": "USA 9; New Zealand 7",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Potamopyrgus%20antipodarum%22%5BOrganism%5D%20AND%20%28%22cytb%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20b%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "anolis-sagrei",
+   "species": "Anolis sagrei",
+   "common": "Brown anole",
+   "group": "Reptile",
+   "tier": "Recommended",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "Cuba, Bahamas, Cayman Islands, Jamaica",
+   "marker": "COI",
+   "gbif": {
+    "total": 130467,
+    "na": 106594,
+    "native": 11322
+   },
+   "notes": "Cuban origin with admixture in Florida.",
+   "markers": [
+    {
+     "marker": "COI",
+     "records": 95,
+     "checked": 95,
+     "with_country": 26,
+     "na": 10,
+     "native": 14,
+     "top": "Cuba 13; USA 10; Belize 2; Jamaica 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Anolis%20sagrei%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "cytb",
+     "records": 9,
+     "checked": 9,
+     "with_country": 6,
+     "na": 6,
+     "native": 0,
+     "top": "USA 6",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Anolis%20sagrei%22%5BOrganism%5D%20AND%20%28%22cytb%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20b%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "coptotermes-formosanus",
+   "species": "Coptotermes formosanus",
+   "common": "Formosan subterranean termite",
+   "group": "Insect",
+   "tier": "Also workable",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "Southern China and Taiwan",
+   "marker": "16S",
+   "gbif": {
+    "total": 761,
+    "na": 630,
+    "native": 87
+   },
+   "notes": "GBIF data sparse in both ranges (630 / 87).",
+   "markers": [
+    {
+     "marker": "16S",
+     "records": 119,
+     "checked": 119,
+     "with_country": 93,
+     "na": 12,
+     "native": 57,
+     "top": "China 47; Bahamas 18; USA 12; Taiwan 10; Japan 2; Viet Nam 2; New Zealand 1; Thailand 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Coptotermes%20formosanus%22%5BOrganism%5D%20AND%20%2216S%20ribosomal%20RNA%22%5BAll%20Fields%5D%20AND%20mitochondrion%5Bfilter%5D"
+    },
+    {
+     "marker": "COI",
+     "records": 86,
+     "checked": 86,
+     "with_country": 78,
+     "na": 11,
+     "native": 54,
+     "top": "China 54; USA 11; Japan 9; Nigeria 2; Madagascar 1; Israel 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Coptotermes%20formosanus%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "megacopta-cribraria",
+   "species": "Megacopta cribraria",
+   "common": "Kudzu bug",
+   "group": "Insect",
+   "tier": "Also workable",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "East and South Asia",
+   "marker": "COI",
+   "gbif": {
+    "total": 6592,
+    "na": 5879,
+    "native": 687
+   },
+   "notes": "Single introduction to Georgia, 2009.",
+   "markers": [
+    {
+     "marker": "COI",
+     "records": 417,
+     "checked": 417,
+     "with_country": 133,
+     "na": 9,
+     "native": 108,
+     "top": "Japan 57; South Korea 44; Honduras 16; USA 9; India 3; China 3; Viet Nam 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Megacopta%20cribraria%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "cytb",
+     "records": 284,
+     "checked": 284,
+     "with_country": 2,
+     "na": 2,
+     "native": 0,
+     "top": "USA 2",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Megacopta%20cribraria%22%5BOrganism%5D%20AND%20%28%22cytb%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20b%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "agrilus-planipennis",
+   "species": "Agrilus planipennis",
+   "common": "Emerald ash borer",
+   "group": "Insect",
+   "tier": "Also workable",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "Northeast Asia",
+   "marker": "COI",
+   "gbif": {
+    "total": 5291,
+    "na": 5120,
+    "native": 85
+   },
+   "notes": "Native GenBank sample small (9); native GBIF points sparse (85).",
+   "markers": [
+    {
+     "marker": "COI",
+     "records": 106,
+     "checked": 106,
+     "with_country": 101,
+     "na": 84,
+     "native": 9,
+     "top": "Canada 52; USA 32; China 9; Ukraine 7; Belarus 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Agrilus%20planipennis%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "cytb",
+     "records": 15,
+     "checked": 15,
+     "with_country": 13,
+     "na": 11,
+     "native": 2,
+     "top": "USA 11; China 2",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Agrilus%20planipennis%22%5BOrganism%5D%20AND%20%28%22cytb%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20b%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "lythrum-salicaria",
+   "species": "Lythrum salicaria",
+   "common": "Purple loosestrife",
+   "group": "Plant",
+   "tier": "Also workable",
+   "se": "Partly",
+   "se_yes": false,
+   "native_range": "Europe and Asia",
+   "marker": "ITS",
+   "gbif": {
+    "total": 827607,
+    "na": 68507,
+    "native": 748891
+   },
+   "notes": "Small GenBank set in both ranges.",
+   "markers": [
+    {
+     "marker": "rbcL",
+     "records": 36,
+     "checked": 36,
+     "with_country": 23,
+     "na": 15,
+     "native": 6,
+     "top": "Canada 13; China 3; Kazakhstan 2; USA 2; Japan 1; Italy 1; United Kingdom 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Lythrum%20salicaria%22%5BOrganism%5D%20AND%20%22rbcL%22%5BAll%20Fields%5D"
+    },
+    {
+     "marker": "ITS",
+     "records": 35,
+     "checked": 35,
+     "with_country": 28,
+     "na": 8,
+     "native": 16,
+     "top": "Canada 6; Ukraine 4; Kazakhstan 3; China 3; Russia 3; USA 2; United Kingdom 2; Latvia 2",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Lythrum%20salicaria%22%5BOrganism%5D%20AND%20%28%22internal%20transcribed%20spacer%22%5BAll%20Fields%5D%20OR%20%22ITS1%22%5BAll%20Fields%5D%20OR%20%22ITS2%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "passer-domesticus",
+   "species": "Passer domesticus",
+   "common": "House sparrow",
+   "group": "Bird",
+   "tier": "Also workable",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "Europe, North Africa, Middle East, South Asia",
+   "marker": "COI",
+   "gbif": {
+    "total": 26514310,
+    "na": 15750903,
+    "native": 8280919
+   },
+   "notes": "Few NA sequences with a country field.",
+   "markers": [
+    {
+     "marker": "control region",
+     "records": 161,
+     "checked": 161,
+     "with_country": 157,
+     "na": 0,
+     "native": 150,
+     "top": "Iran 75; Czech Republic 10; Slovenia 9; Spain 9; Romania 8; France 7; Norway 7; Israel 6",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Passer%20domesticus%22%5BOrganism%5D%20AND%20%28%22control%20region%22%5BAll%20Fields%5D%20OR%20%22D-loop%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "COI",
+     "records": 141,
+     "checked": 141,
+     "with_country": 134,
+     "na": 7,
+     "native": 64,
+     "top": "Iran 32; Qatar 19; India 15; New Zealand 13; Iraq 11; Argentina 7; Russia 5; Puerto Rico 4",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Passer%20domesticus%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "hemidactylus-turcicus",
+   "species": "Hemidactylus turcicus",
+   "common": "Mediterranean house gecko",
+   "group": "Reptile",
+   "tier": "Also workable",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "Mediterranean region",
+   "marker": "COI",
+   "gbif": {
+    "total": 57403,
+    "na": 37894,
+    "native": 19131
+   },
+   "notes": "Small sequence set; present in Mississippi.",
+   "markers": [
+    {
+     "marker": "cytb",
+     "records": 163,
+     "checked": 163,
+     "with_country": 55,
+     "na": 1,
+     "native": 52,
+     "top": "Turkey 14; Egypt 9; Jordan 8; Greece 7; Syria 5; Croatia 3; Peru 2; Spain 2",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Hemidactylus%20turcicus%22%5BOrganism%5D%20AND%20%28%22cytb%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20b%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "COI",
+     "records": 22,
+     "checked": 22,
+     "with_country": 13,
+     "na": 5,
+     "native": 7,
+     "top": "Malta 6; USA 5; South Korea 1; Greece 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Hemidactylus%20turcicus%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "halyomorpha-halys",
+   "species": "Halyomorpha halys",
+   "common": "Brown marmorated stink bug",
+   "group": "Insect",
+   "tier": "Also workable",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "East Asia (China, Japan, Korea)",
+   "marker": "COI",
+   "gbif": {
+    "total": 206113,
+    "na": 55296,
+    "native": 6039
+   },
+   "notes": "1,699 COI records, only 600 checked: NA count is a floor.",
+   "markers": [
+    {
+     "marker": "COI",
+     "records": 1699,
+     "checked": 600,
+     "with_country": 594,
+     "na": 5,
+     "native": 22,
+     "top": "Georgia 180; Russia 132; Belgium 99; Serbia 79; Italy 36; Ukraine 16; Kazakhstan 12; China 12",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Halyomorpha%20halys%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "control region",
+     "records": 27,
+     "checked": 27,
+     "with_country": 4,
+     "na": 0,
+     "native": 0,
+     "top": "Kazakhstan 4",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Halyomorpha%20halys%22%5BOrganism%5D%20AND%20%28%22control%20region%22%5BAll%20Fields%5D%20OR%20%22D-loop%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "alliaria-petiolata",
+   "species": "Alliaria petiolata",
+   "common": "Garlic mustard",
+   "group": "Plant",
+   "tier": "Also workable",
+   "se": "Partly (TN, KY, VA)",
+   "se_yes": false,
+   "native_range": "Europe",
+   "marker": "rbcL",
+   "gbif": {
+    "total": 1027554,
+    "na": 120784,
+    "native": 901799
+   },
+   "notes": "Native GenBank sample small (5).",
+   "markers": [
+    {
+     "marker": "rbcL",
+     "records": 34,
+     "checked": 34,
+     "with_country": 28,
+     "na": 23,
+     "native": 5,
+     "top": "Canada 16; USA 7; United Kingdom 5",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Alliaria%20petiolata%22%5BOrganism%5D%20AND%20%22rbcL%22%5BAll%20Fields%5D"
+    },
+    {
+     "marker": "ITS",
+     "records": 29,
+     "checked": 29,
+     "with_country": 11,
+     "na": 8,
+     "native": 3,
+     "top": "Canada 6; United Kingdom 3; USA 2",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Alliaria%20petiolata%22%5BOrganism%5D%20AND%20%28%22internal%20transcribed%20spacer%22%5BAll%20Fields%5D%20OR%20%22ITS1%22%5BAll%20Fields%5D%20OR%20%22ITS2%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "ailanthus-altissima",
+   "species": "Ailanthus altissima",
+   "common": "Tree-of-heaven",
+   "group": "Plant",
+   "tier": "Also workable",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "China and Taiwan",
+   "marker": "rbcL",
+   "gbif": {
+    "total": 229522,
+    "na": 59251,
+    "native": 1646
+   },
+   "notes": "Small GenBank set in both ranges.",
+   "markers": [
+    {
+     "marker": "rbcL",
+     "records": 37,
+     "checked": 37,
+     "with_country": 19,
+     "na": 6,
+     "native": 4,
+     "top": "USA 4; China 3; Switzerland 2; Pakistan 2; Canada 2; Bulgaria 1; South Korea 1; Egypt 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Ailanthus%20altissima%22%5BOrganism%5D%20AND%20%22rbcL%22%5BAll%20Fields%5D"
+    },
+    {
+     "marker": "ITS",
+     "records": 17,
+     "checked": 17,
+     "with_country": 9,
+     "na": 0,
+     "native": 3,
+     "top": "China 3; Switzerland 2; Italy 1; United Kingdom 1; Pakistan 1; South Korea 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Ailanthus%20altissima%22%5BOrganism%5D%20AND%20%28%22internal%20transcribed%20spacer%22%5BAll%20Fields%5D%20OR%20%22ITS1%22%5BAll%20Fields%5D%20OR%20%22ITS2%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "myocastor-coypus",
+   "species": "Myocastor coypus",
+   "common": "Nutria",
+   "group": "Mammal",
+   "tier": "Also workable",
+   "se": "Yes (LA, MS)",
+   "se_yes": true,
+   "native_range": "Southern South America",
+   "marker": "cytb",
+   "gbif": {
+    "total": 180014,
+    "na": 10317,
+    "native": 5038
+   },
+   "notes": "Small GenBank set.",
+   "markers": [
+    {
+     "marker": "control region",
+     "records": 32,
+     "checked": 32,
+     "with_country": 31,
+     "na": 0,
+     "native": 29,
+     "top": "Argentina 28; South Korea 2; Brazil 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Myocastor%20coypus%22%5BOrganism%5D%20AND%20%28%22control%20region%22%5BAll%20Fields%5D%20OR%20%22D-loop%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "cytb",
+     "records": 18,
+     "checked": 18,
+     "with_country": 15,
+     "na": 3,
+     "native": 4,
+     "top": "Japan 5; Brazil 4; USA 3; South Korea 2; Germany 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Myocastor%20coypus%22%5BOrganism%5D%20AND%20%28%22cytb%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20b%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "python-bivittatus",
+   "species": "Python bivittatus",
+   "common": "Burmese python",
+   "group": "Reptile",
+   "tier": "Also workable",
+   "se": "Yes (FL)",
+   "se_yes": true,
+   "native_range": "Southeast Asia",
+   "marker": "cytb",
+   "gbif": {
+    "total": 10516,
+    "na": 9664,
+    "native": 428
+   },
+   "notes": "Small GenBank set; Everglades origin work exists.",
+   "markers": [
+    {
+     "marker": "control region",
+     "records": 68,
+     "checked": 68,
+     "with_country": 66,
+     "na": 0,
+     "native": 66,
+     "top": "China 38; Viet Nam 28",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Python%20bivittatus%22%5BOrganism%5D%20AND%20%28%22control%20region%22%5BAll%20Fields%5D%20OR%20%22D-loop%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "cytb",
+     "records": 54,
+     "checked": 54,
+     "with_country": 16,
+     "na": 5,
+     "native": 3,
+     "top": "Hong Kong 8; USA 5; Thailand 2; China 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Python%20bivittatus%22%5BOrganism%5D%20AND%20%28%22cytb%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20b%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "solenopsis-invicta",
+   "species": "Solenopsis invicta",
+   "common": "Red imported fire ant",
+   "group": "Insect",
+   "tier": "Also workable",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "South America (Argentina, Brazil, Paraguay)",
+   "marker": "COI",
+   "gbif": {
+    "total": 27379,
+    "na": 24152,
+    "native": 1662
+   },
+   "notes": "1,048 COI records, 600 checked; native records mostly lack a country field. Check before assigning.",
+   "markers": [
+    {
+     "marker": "COI",
+     "records": 1048,
+     "checked": 600,
+     "with_country": 600,
+     "na": 431,
+     "native": 3,
+     "top": "USA 431; South Korea 90; Taiwan 53; China 10; Viet Nam 9; Bermuda 4; Brazil 3",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Solenopsis%20invicta%22%5BOrganism%5D%20AND%20%28%22COI%22%5BAll%20Fields%5D%20OR%20%22COX1%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20oxidase%20subunit%20I%22%5BAll%20Fields%5D%20OR%20%22cytochrome%20c%20oxidase%20subunit%201%22%5BAll%20Fields%5D%29"
+    },
+    {
+     "marker": "control region",
+     "records": 8,
+     "checked": 8,
+     "with_country": 0,
+     "na": 0,
+     "native": 0,
+     "top": "",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Solenopsis%20invicta%22%5BOrganism%5D%20AND%20%28%22control%20region%22%5BAll%20Fields%5D%20OR%20%22D-loop%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "alternanthera-philoxeroides",
+   "species": "Alternanthera philoxeroides",
+   "common": "Alligatorweed",
+   "group": "Plant",
+   "tier": "Also workable",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "South America (Argentina, Uruguay, Brazil)",
+   "marker": "ITS",
+   "gbif": {
+    "total": 40634,
+    "na": 24487,
+    "native": 1123
+   },
+   "notes": "Small GenBank set; clonal in NA.",
+   "markers": [
+    {
+     "marker": "rbcL",
+     "records": 38,
+     "checked": 38,
+     "with_country": 28,
+     "na": 2,
+     "native": 0,
+     "top": "China 22; Sri Lanka 4; USA 2",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Alternanthera%20philoxeroides%22%5BOrganism%5D%20AND%20%22rbcL%22%5BAll%20Fields%5D"
+    },
+    {
+     "marker": "ITS",
+     "records": 33,
+     "checked": 33,
+     "with_country": 26,
+     "na": 3,
+     "native": 11,
+     "top": "Argentina 11; China 7; Sri Lanka 4; USA 3; India 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Alternanthera%20philoxeroides%22%5BOrganism%5D%20AND%20%28%22internal%20transcribed%20spacer%22%5BAll%20Fields%5D%20OR%20%22ITS1%22%5BAll%20Fields%5D%20OR%20%22ITS2%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  },
+  {
+   "slug": "triadica-sebifera",
+   "species": "Triadica sebifera",
+   "common": "Chinese tallow",
+   "group": "Plant",
+   "tier": "Also workable",
+   "se": "Yes",
+   "se_yes": true,
+   "native_range": "China, Taiwan, Japan",
+   "marker": "rbcL",
+   "gbif": {
+    "total": 31711,
+    "na": 23824,
+    "native": 6286
+   },
+   "notes": "Small GenBank set in both ranges.",
+   "markers": [
+    {
+     "marker": "rbcL",
+     "records": 27,
+     "checked": 27,
+     "with_country": 17,
+     "na": 3,
+     "native": 11,
+     "top": "China 8; USA 3; South Korea 2; Japan 1; Kenya 1; India 1; Pakistan 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Triadica%20sebifera%22%5BOrganism%5D%20AND%20%22rbcL%22%5BAll%20Fields%5D"
+    },
+    {
+     "marker": "ITS",
+     "records": 26,
+     "checked": 26,
+     "with_country": 16,
+     "na": 1,
+     "native": 15,
+     "top": "China 13; Japan 2; USA 1",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=%22Triadica%20sebifera%22%5BOrganism%5D%20AND%20%28%22internal%20transcribed%20spacer%22%5BAll%20Fields%5D%20OR%20%22ITS1%22%5BAll%20Fields%5D%20OR%20%22ITS2%22%5BAll%20Fields%5D%29"
+    }
+   ]
+  }
+ ]
+}

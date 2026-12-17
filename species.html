@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Species · Invasive Species Project Browser</title>
+  <meta name="claude:search" content="Species page for a course on invasive species: facts, an occurrence map from GBIF, GenBank sequence counts by gene region and range, and a section for student project results. Like a species profile or field guide entry.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site">
+    <h1><a href="index.html">Invasive Species Project Browser</a></h1>
+    <p><a href="index.html">← All species</a></p>
+  </header>
+
+  <main id="main">
+    <p class="empty">Loading…</p>
+  </main>
+
+  <footer id="foot"></footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/species.js"></script>
+</body>
+</html>
