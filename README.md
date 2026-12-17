@@ -8,7 +8,7 @@ It is plain HTML, CSS and JavaScript. There is no build step.
 
 1. Create a new GitHub repository (e.g. `invasive-species-browser`) and upload the contents of this folder to it, keeping the folder structure.
 2. In the repository, go to **Settings → Pages**, set **Source** to *Deploy from a branch*, pick `main` and `/ (root)`, and save.
-3. After a minute the site is live at `https://<your-username>.github.io/<repo-name>/`.
+3. After a minute the site is live at `https://meganlsmith.github.io/invasive-species-browser/`.
 
 To preview locally, run `python3 -m http.server` in this folder and open http://localhost:8000. Opening `index.html` directly from disk will not load the data.
 
